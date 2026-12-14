@@ -1,0 +1,11 @@
+# The app lives in the navbat/ subfolder: a Vite + React frontend built with npm,
+# plus a Netlify Function (netlify/functions/api.mjs) that serves /api/*.
+# `npm ci` installs the locked dependencies (including vite) before building.
+[build]
+  base = "navbat"
+  command = "npm ci && npm run build"
+  publish = "dist"
+  functions = "netlify/functions"
+
+[build.environment]
+  NODE_VERSION = "22"
