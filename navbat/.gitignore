@@ -1,0 +1,8 @@
+node_modules/
+dist/
+__pycache__/
+backend/.venv/
+backend/queue.db
+.env
+
+.netlify/
